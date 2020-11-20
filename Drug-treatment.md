@@ -43,8 +43,6 @@
 ### Validation artifacts
 #### ShEx
 
-Drug treatment
-
 ```ShEx
 
 ```
