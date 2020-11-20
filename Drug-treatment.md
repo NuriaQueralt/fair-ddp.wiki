@@ -3,14 +3,6 @@
 
 ***
 
-### ShEx
-
-```SEx
-
-```
-
-***
-
 ### Example turtle
 
 ```ttl
@@ -45,3 +37,16 @@
    sio:SIO_000008 sio:SIO_010038 ;
    sio:SIO_000244 :drug_ingredient_ .
 ```
+
+***
+
+### Validation artifacts
+#### ShEx
+
+Drug treatment
+
+```ShEx
+
+```
+
+***
